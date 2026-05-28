@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StayMovies</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.4.0/css/all.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="contenedor-principal">
+        <header>
+            <div class="icono-logo">
+                <i class="fa-solid fa-clapperboard"></i>
+            </div>
+            <h1>Explorador de Peliculas</h1>
+            <p class="subtitulo">Descubre tu próxima película favorita. Busca entre miles de titulos y encuentra
+                exactamente lo que estás buscando.</p>
+
+            <div class="buscador-wrapper">
+                <div class="input-contenedor">
+                    <i class="fa-solid fa-magnifying-glass icono-lupa"></i>
+                    <input type="text" id="input-busqueda" placeholder="Buscar películas...">
+                </div>
+                <button id="btn-buscar">
+                    <i class="fa-solid fa-magnifying-glass"></i> Buscar
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <section id="contenedor-peliculas" class="galeria">
+                <div class="estado-inicial">
+                    <div class="icono-circulo">
+                        <i class="fa-solid fa-film"></i>
+                    </div>
+                    <h2>Comienza tu búsqueda</h2>
+                    <p>Ingresa el nombre de una película o un género para descubrir nuevas opciones.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
